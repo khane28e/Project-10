@@ -1,0 +1,22 @@
+operator = input("Enter your operator: (+ - * /)")
+num1 = float(input("enter the 1th number:"))
+num2 = float(input("enter the 2th number:"))
+
+if operator == "+":
+  results = num1 + num2
+  print(results, 3)
+
+elif operator == "-":
+  results = num1 - num2
+  print(results, 3)
+
+elif operator == "*":
+  results = num1 * num2
+  print(results, 3)
+
+elif operator == "/":
+  results = num1 / num2
+  print(results, 3)
+
+else:
+  print(f"{operator} is not a valid operator, please try again!")
